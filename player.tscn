@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://bt4xtbb4htuts"]
+
+[ext_resource type="Script" uid="uid://b3kuelvbko25n" path="res://player.gd" id="1_onrkg"]
+[ext_resource type="Texture2D" uid="uid://e8qsy4an1wt" path="res://plane2.png" id="2_hqtel"]
+[ext_resource type="Texture2D" uid="uid://cp83x41ehpqqv" path="res://plane.png" id="3_sweqy"]
+[ext_resource type="Texture2D" uid="uid://cdm23oxrpci6x" path="res://plane3.png" id="4_2hs0m"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_onrkg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_hqtel")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_sweqy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_2hs0m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_sweqy")
+}],
+"loop": true,
+"name": &"fly",
+"speed": 5.0
+}]
+
+[node name="Player" type="Area2D" unique_id=1572643634]
+script = ExtResource("1_onrkg")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=390901890]
+scale = Vector2(0.25, 0.25)
+sprite_frames = SubResource("SpriteFrames_onrkg")
+animation = &"fly"
+
+[node name="Collider" type="CollisionPolygon2D" parent="." unique_id=131281011]
+polygon = PackedVector2Array(-28, -30, -3, -13, 3, -14, 6, -11, 6, -8, 20, -17, 29, -21, 34, -22, 41, -21, 42, -16, 34, -7, 29, -4, 25, -2, 29, 1, 29, 4, 26, 7, 19, 5, 15, 6, 11, 8, 10, 6, 3, 10, -3, 10, -9, 14, -9, 16, -11, 17, -18, 15, -24, 15, -31, 14, -31, 12, -39, 10, -44, 7, -42, 5, -36, 4, -28, 7, -28, 0, -26, -4, -24, -4, -19, 2, -15, 2, -11, -2, -15, -6, -18, -9, -23, -13, -27, -18, -30, -22, -36, -29, -39, -34, -39, -38, -36, -39, -34, -36, -32, -33, -29, -31)
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="hit" from="." to="." method="_on_hit"]

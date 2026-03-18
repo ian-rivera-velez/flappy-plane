@@ -1,0 +1,258 @@
+[gd_scene format=3 uid="uid://dfejm0gkb7l27"]
+
+[ext_resource type="Script" uid="uid://ddhrjmdgcjnyp" path="res://pillar.gd" id="1_prx2m"]
+[ext_resource type="Texture2D" uid="uid://bmnc57xn26j84" path="res://bird.png" id="2_48u16"]
+[ext_resource type="Texture2D" uid="uid://di17tpt6ascyu" path="res://gif-frames/ender dragon.png" id="3_6d3rn"]
+[ext_resource type="Texture2D" uid="uid://hhs6dmeq0x8m" path="res://spiderman.png" id="4_qvxf5"]
+[ext_resource type="Texture2D" uid="uid://blk3uulrip5ai" path="res://storm.png" id="5_jioor"]
+[ext_resource type="Texture2D" uid="uid://fr355b8hikj8" path="res://storm2.png" id="6_mlqdj"]
+[ext_resource type="Texture2D" uid="uid://bx0ba2aligx6m" path="res://gif-frames/frame-1.jpg" id="7_ko6nd"]
+[ext_resource type="Texture2D" uid="uid://bwi6pe520ytjx" path="res://gif-frames/frame-2.jpg" id="8_jbxpm"]
+[ext_resource type="Texture2D" uid="uid://7mouliegkom2" path="res://gif-frames/frame-4.jpg" id="9_jpq3r"]
+[ext_resource type="Texture2D" uid="uid://ckv26cmuyj8i2" path="res://gif-frames/frame-3.jpg" id="10_3v7jq"]
+[ext_resource type="Texture2D" uid="uid://crvheh2utk52r" path="res://gif-frames/frame-5.jpg" id="11_poka4"]
+[ext_resource type="Texture2D" uid="uid://ddrtmnqseyt0i" path="res://gif-frames/frame-6.jpg" id="12_or764"]
+[ext_resource type="Texture2D" uid="uid://d3b1xtbs6ssgy" path="res://gif-frames/frame-7.jpg" id="13_3y314"]
+[ext_resource type="Texture2D" uid="uid://3kwjijwk51p7" path="res://gif-frames/frame-9.jpg" id="14_efr5m"]
+[ext_resource type="Texture2D" uid="uid://d3kqxov1mlokv" path="res://gif-frames/frame-8.jpg" id="15_4l82a"]
+[ext_resource type="Texture2D" uid="uid://6x8qncw0xmh0" path="res://gif-frames/frame-11.jpg" id="16_b226e"]
+[ext_resource type="Texture2D" uid="uid://cwclcio8uyd4y" path="res://gif-frames/frame-10.jpg" id="17_nir5d"]
+[ext_resource type="Texture2D" uid="uid://fkl2jg3j6bdj" path="res://gif-frames/frame-12.jpg" id="18_e1y35"]
+[ext_resource type="Texture2D" uid="uid://c44kniq6afn71" path="res://gif-frames/frame-13.jpg" id="19_0prq6"]
+[ext_resource type="Texture2D" uid="uid://chh2d1t2kqohj" path="res://gif-frames/frame-14.jpg" id="20_7uphi"]
+[ext_resource type="Texture2D" uid="uid://biip0sg87rmjj" path="res://gif-frames/frame-16.jpg" id="21_fimd5"]
+[ext_resource type="Texture2D" uid="uid://bqv1nbifvxbjc" path="res://gif-frames/frame-15.jpg" id="22_ao238"]
+[ext_resource type="Texture2D" uid="uid://we2ie216xota" path="res://gif-frames/frame-17.jpg" id="23_8pxg5"]
+[ext_resource type="Texture2D" uid="uid://c1x2lsplsg65b" path="res://gif-frames/frame-18.jpg" id="24_ptbxu"]
+[ext_resource type="Texture2D" uid="uid://cbvhyaakp1cip" path="res://gif-frames/frame-19.jpg" id="25_f0dre"]
+[ext_resource type="Texture2D" uid="uid://8vhm40e3yog0" path="res://gif-frames/frame-21.jpg" id="26_7b4pe"]
+[ext_resource type="Texture2D" uid="uid://sil2gpj7acj4" path="res://gif-frames/frame-20.jpg" id="27_71258"]
+[ext_resource type="Texture2D" uid="uid://ck16p0t8lycio" path="res://gif-frames/frame-22.jpg" id="28_xk7sj"]
+[ext_resource type="Texture2D" uid="uid://due46sj2527q5" path="res://gif-frames/frame-23.jpg" id="29_jyki4"]
+[ext_resource type="Texture2D" uid="uid://ck6c6ud5bsh6j" path="res://gif-frames/frame-24.jpg" id="30_syvnf"]
+[ext_resource type="Texture2D" uid="uid://rhuiadg7h82j" path="res://gif-frames/frame-26.jpg" id="31_l2uwa"]
+[ext_resource type="Texture2D" uid="uid://kob6jamse8g6" path="res://gif-frames/frame-25.jpg" id="32_s1fhk"]
+[ext_resource type="Texture2D" uid="uid://cuo30wppqrh8n" path="res://gif-frames/frame-27.jpg" id="33_8e8mh"]
+[ext_resource type="Texture2D" uid="uid://bnh8ggognp4uw" path="res://gif-frames/frame-28.jpg" id="34_d15va"]
+[ext_resource type="Texture2D" uid="uid://b1xijeucyo3kc" path="res://ufo.png" id="35_gph04"]
+[ext_resource type="Texture2D" uid="uid://2bdrwysv6fod" path="res://building.png" id="36_hvp6t"]
+[ext_resource type="Texture2D" uid="uid://56gowy1u8nkv" path="res://building 2.png" id="37_0pfnh"]
+[ext_resource type="Texture2D" uid="uid://syvetpkm6k41" path="res://big ben.png" id="40_uffr5"]
+[ext_resource type="Texture2D" uid="uid://3tun6mn08xk1" path="res://eiffel tower.png" id="41_u1gh6"]
+[ext_resource type="Texture2D" uid="uid://dkdjca006a8wd" path="res://statue of liberty.png" id="42_3s6o1"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hoqbv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_48u16")
+}],
+"loop": true,
+"name": &"bird",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_6d3rn")
+}],
+"loop": true,
+"name": &"dragon",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_qvxf5")
+}],
+"loop": true,
+"name": &"spiderman",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_jioor")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_mlqdj")
+}],
+"loop": true,
+"name": &"storm",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_ko6nd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_jbxpm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_jpq3r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_3v7jq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_poka4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_or764")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_3y314")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_efr5m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_4l82a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_b226e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_nir5d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_e1y35")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_0prq6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_7uphi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_fimd5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_ao238")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_8pxg5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_ptbxu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_f0dre")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_7b4pe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_71258")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_xk7sj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_jyki4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_syvnf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_l2uwa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_s1fhk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_8e8mh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_d15va")
+}],
+"loop": true,
+"name": &"sun",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("35_gph04")
+}],
+"loop": true,
+"name": &"ufo",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_prx2m"]
+size = Vector2(99.5, 258)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gkwb8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("36_hvp6t")
+}],
+"loop": true,
+"name": &"1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("37_0pfnh")
+}],
+"loop": true,
+"name": &"2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("40_uffr5")
+}],
+"loop": true,
+"name": &"big_ben",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("41_u1gh6")
+}],
+"loop": true,
+"name": &"eiffel_tower",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("42_3s6o1")
+}],
+"loop": true,
+"name": &"statue",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_48u16"]
+size = Vector2(77, 290)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6d3rn"]
+size = Vector2(20, 179)
+
+[node name="Pillar" type="Area2D" unique_id=2068757107 groups=["pillars"]]
+script = ExtResource("1_prx2m")
+
+[node name="Top" type="AnimatedSprite2D" parent="." unique_id=180328891 groups=["pillars"]]
+position = Vector2(0, -262)
+sprite_frames = SubResource("SpriteFrames_hoqbv")
+animation = &"bird"
+
+[node name="TopCollision" type="CollisionShape2D" parent="." unique_id=1307381518 groups=["pillars"]]
+position = Vector2(0.25, -242)
+shape = SubResource("RectangleShape2D_prx2m")
+
+[node name="Bottom" type="AnimatedSprite2D" parent="." unique_id=274245267 groups=["pillars"]]
+position = Vector2(0, 238)
+sprite_frames = SubResource("SpriteFrames_gkwb8")
+animation = &"eiffel_tower"
+
+[node name="BottomCollision" type="CollisionShape2D" parent="." unique_id=1255474961 groups=["pillars"]]
+position = Vector2(1, 247)
+shape = SubResource("RectangleShape2D_48u16")
+
+[node name="ScoreChecker" type="Area2D" parent="." unique_id=55565918 groups=["score_checker"]]
+position = Vector2(0, -13)
+metadata/_edit_group_ = true
+
+[node name="ScoreCheckerCollision" type="CollisionShape2D" parent="ScoreChecker" unique_id=1966505310 groups=["score_checker"]]
+position = Vector2(0, 1.5)
+shape = SubResource("RectangleShape2D_6d3rn")

@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://xmwps1imx1sa"]
+
+[ext_resource type="Script" uid="uid://wt8a3w87kdvo" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://bt4xtbb4htuts" path="res://player.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://dfejm0gkb7l27" path="res://pillar.tscn" id="2_h2yge"]
+[ext_resource type="PackedScene" uid="uid://bk4wpqxddvis5" path="res://hud.tscn" id="4_1bvp3"]
+
+[sub_resource type="Curve2D" id="Curve2D_0xm2m"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 1152, -2, 0, 0, 0, 0, 1151, 647)
+}
+point_count = 2
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lquwl"]
+size = Vector2(1174, 40.75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1bvp3"]
+size = Vector2(1190, 27.5)
+
+[node name="Main" type="Node" unique_id=330561215]
+script = ExtResource("1_0xm2m")
+pillar_scene = ExtResource("2_h2yge")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1305768989]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.15226322, 0.6042628, 0.800621, 1)
+
+[node name="Player" parent="." unique_id=1469169676 instance=ExtResource("1_ig7tw")]
+
+[node name="StartingPos" type="Marker2D" parent="." unique_id=386451845]
+position = Vector2(243, 329)
+
+[node name="PillarSpawnPath" type="Path2D" parent="." unique_id=168351473]
+curve = SubResource("Curve2D_0xm2m")
+
+[node name="PillarSpawnerLocation" type="PathFollow2D" parent="PillarSpawnPath" unique_id=1290922291]
+position = Vector2(1152, -2)
+rotation = 1.5723372
+
+[node name="PillarTimer" type="Timer" parent="." unique_id=129859215]
+wait_time = 2.0
+
+[node name="HUD" parent="." unique_id=1160575554 instance=ExtResource("4_1bvp3")]
+
+[node name="Top" type="Area2D" parent="." unique_id=152156955 groups=["Boundaries"]]
+position = Vector2(573, -5)
+
+[node name="TopCollision" type="CollisionShape2D" parent="Top" unique_id=1179577096]
+position = Vector2(0, 27.625)
+shape = SubResource("RectangleShape2D_lquwl")
+
+[node name="Bottom" type="Area2D" parent="." unique_id=1348902470 groups=["Boundaries"]]
+
+[node name="BottomCollision" type="CollisionShape2D" parent="Bottom" unique_id=1267808690]
+position = Vector2(579, 634.75)
+shape = SubResource("RectangleShape2D_1bvp3")
+
+[connection signal="hit" from="Player" to="." method="game_over"]
+[connection signal="scored" from="Player" to="." method="_on_player_scored"]
+[connection signal="timeout" from="PillarTimer" to="." method="_on_pillar_timer_timeout"]
+[connection signal="start_game" from="HUD" to="." method="_on_hud_start_game"]

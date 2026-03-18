@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://dfejm0gkb7l27"]
+
+[ext_resource type="Texture2D" uid="uid://cimwy13tmgubf" path="res://pillar.png" id="1_rjv88"]
+[ext_resource type="Script" uid="uid://ddhrjmdgcjnyp" path="res://pillar.gd" id="1_tcmdu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tcmdu"]
+size = Vector2(94, 520)
+
+[node name="Pillar" type="Area2D" unique_id=662553314]
+script = ExtResource("1_tcmdu")
+
+[node name="Top" type="Sprite2D" parent="." unique_id=2072718956]
+position = Vector2(0, -377.5)
+scale = Vector2(1.5, 3.9469697)
+texture = ExtResource("1_rjv88")
+
+[node name="Bottom" type="Sprite2D" parent="." unique_id=1579495319]
+position = Vector2(1, 395.5)
+scale = Vector2(1.5, 3.9772727)
+texture = ExtResource("1_rjv88")
+
+[node name="TopCollision" type="CollisionShape2D" parent="." unique_id=1293519127]
+position = Vector2(0, -378)
+shape = SubResource("RectangleShape2D_tcmdu")
+
+[node name="BottomCollision" type="CollisionShape2D" parent="." unique_id=895303503]
+position = Vector2(1, 394)
+shape = SubResource("RectangleShape2D_tcmdu")
+
+[node name="CenterPosition" type="Marker2D" parent="." unique_id=548352831]
+position = Vector2(0, 1.5258789e-05)
+scale = Vector2(1.5, 3.9469697)
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1944814198]
+position = Vector2(0, -249)
+
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

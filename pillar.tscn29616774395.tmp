@@ -1,0 +1,107 @@
+[gd_scene format=3 uid="uid://dfejm0gkb7l27"]
+
+[ext_resource type="Script" uid="uid://ddhrjmdgcjnyp" path="res://pillar.gd" id="1_tcmdu"]
+[ext_resource type="Texture2D" uid="uid://bmnc57xn26j84" path="res://bird.png" id="2_avu7i"]
+[ext_resource type="Texture2D" uid="uid://hhs6dmeq0x8m" path="res://spiderman.png" id="3_51ywq"]
+[ext_resource type="Texture2D" uid="uid://blk3uulrip5ai" path="res://storm.png" id="4_nbsrf"]
+[ext_resource type="Texture2D" uid="uid://b1xijeucyo3kc" path="res://ufo.png" id="5_pd4v1"]
+[ext_resource type="Texture2D" uid="uid://2bdrwysv6fod" path="res://building.png" id="6_8k41h"]
+[ext_resource type="Texture2D" uid="uid://56gowy1u8nkv" path="res://building 2.png" id="7_g1a0c"]
+[ext_resource type="Texture2D" uid="uid://3wgr73myqqdp" path="res://building 4.png" id="9_n8mmf"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sdx1v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_avu7i")
+}],
+"loop": true,
+"name": &"bird",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_51ywq")
+}],
+"loop": true,
+"name": &"spiderman",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_nbsrf")
+}],
+"loop": true,
+"name": &"storm",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_pd4v1")
+}],
+"loop": true,
+"name": &"ufo",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ai3yk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_8k41h")
+}],
+"loop": true,
+"name": &"1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_g1a0c")
+}],
+"loop": true,
+"name": &"2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_n8mmf")
+}],
+"loop": true,
+"name": &"4",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tcmdu"]
+size = Vector2(94, 606)
+
+[node name="Pillar" type="Area2D" unique_id=662553314 groups=["pillars"]]
+script = ExtResource("1_tcmdu")
+
+[node name="Top" type="AnimatedSprite2D" parent="." unique_id=342675615]
+position = Vector2(0, -327.5)
+scale = Vector2(1, 1.6833333)
+sprite_frames = SubResource("SpriteFrames_sdx1v")
+animation = &"spiderman"
+
+[node name="Bottom" type="AnimatedSprite2D" parent="." unique_id=902787180]
+position = Vector2(1, 395.5)
+scale = Vector2(0.754, 2)
+sprite_frames = SubResource("SpriteFrames_ai3yk")
+animation = &"2"
+
+[node name="TopCollision" type="CollisionShape2D" parent="." unique_id=1293519127]
+position = Vector2(0, -378)
+shape = SubResource("RectangleShape2D_tcmdu")
+
+[node name="BottomCollision" type="CollisionShape2D" parent="." unique_id=895303503]
+position = Vector2(1, 409)
+shape = SubResource("RectangleShape2D_tcmdu")
+
+[node name="CenterPosition" type="Marker2D" parent="." unique_id=548352831]
+position = Vector2(0, 1.5258789e-05)
+scale = Vector2(1.5, 3.9469697)
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1944814198]
+position = Vector2(0, -249)
+
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]
